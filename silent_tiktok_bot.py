@@ -19,6 +19,7 @@ TIKTOK_USERS = [
     "mahsa9946",
     "apparentlysalma",
     "peach_fuzzz0",
+    "maloyaaska",
 ]
 
 MAX_AGE_SECONDS = 21600  # 6 heures (au lieu de 3h pour éviter de rater les posts)

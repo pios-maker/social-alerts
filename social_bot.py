@@ -23,6 +23,7 @@ TIKTOK_USERS = [
     "apparentlysalma",
     "angelina_deoll",
     "peach_fuzzz0",
+    "maloyaaska",
 ]
 
 MAX_AGE_SECONDS = 10800
